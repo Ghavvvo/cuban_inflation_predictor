@@ -88,10 +88,12 @@
 {"type": "prediction", "generated_at": "2026-11-29T19:42:38.597275+00:00", "date": "2026-11-30", "predicted": 983.06, "actual": 980.0}
 {"type": "retrain", "at": "2026-11-29T21:04:54.907958+00:00", "best_model": "WeightedEnsemble", "score_val": 0.0809661027257436}
 {"type": "prediction", "generated_at": "2026-12-01T00:38:22.246678+00:00", "date": "2026-12-01", "predicted": 982.03, "actual": 985.0}
-{"type": "prediction", "generated_at": "2026-12-02T09:43:44.816631+00:00", "date": "2026-12-02", "predicted": 986.96, "actual": null}
-{"type": "prediction", "generated_at": "2026-12-02T09:43:44.816631+00:00", "date": "2026-12-03", "predicted": 987.18, "actual": null}
-{"type": "prediction", "generated_at": "2026-12-02T09:43:44.816631+00:00", "date": "2026-12-04", "predicted": 987.99, "actual": null}
-{"type": "prediction", "generated_at": "2026-12-02T09:43:44.816631+00:00", "date": "2026-12-05", "predicted": 990.74, "actual": null}
-{"type": "prediction", "generated_at": "2026-12-02T09:43:44.816631+00:00", "date": "2026-12-06", "predicted": 992.01, "actual": null}
-{"type": "prediction", "generated_at": "2026-12-02T09:43:44.816631+00:00", "date": "2026-12-07", "predicted": 994.51, "actual": null}
-{"type": "prediction", "generated_at": "2026-12-02T09:43:44.816631+00:00", "date": "2026-12-08", "predicted": 994.6, "actual": null}
+{"type": "prediction", "generated_at": "2026-12-02T09:43:44.816631+00:00", "date": "2026-12-02", "predicted": 986.96, "actual": 980.0}
+{"type": "prediction", "generated_at": "2026-12-02T09:43:44.816631+00:00", "date": "2026-12-03", "predicted": 987.18, "actual": 980.0}
+{"type": "prediction", "generated_at": "2026-12-03T14:06:14.541698+00:00", "date": "2026-12-04", "predicted": 981.64, "actual": null}
+{"type": "prediction", "generated_at": "2026-12-03T14:06:14.541698+00:00", "date": "2026-12-05", "predicted": 980.56, "actual": null}
+{"type": "prediction", "generated_at": "2026-12-03T14:06:14.541698+00:00", "date": "2026-12-06", "predicted": 980.63, "actual": null}
+{"type": "prediction", "generated_at": "2026-12-03T14:06:14.541698+00:00", "date": "2026-12-07", "predicted": 982.66, "actual": null}
+{"type": "prediction", "generated_at": "2026-12-03T14:06:14.541698+00:00", "date": "2026-12-08", "predicted": 983.45, "actual": null}
+{"type": "prediction", "generated_at": "2026-12-03T14:06:14.541698+00:00", "date": "2026-12-09", "predicted": 985.21, "actual": null}
+{"type": "prediction", "generated_at": "2026-12-03T14:06:14.541698+00:00", "date": "2026-12-10", "predicted": 984.46, "actual": null}
