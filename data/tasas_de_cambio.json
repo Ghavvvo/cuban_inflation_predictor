@@ -1,25 +1,6 @@
 [
   [
     {
-      "_id": "2024-12-05",
-      "avg": 328.02,
-      "count_values": 313,
-      "cur": "USD",
-      "first": {
-        "date": "2024-12-04 07:06:11",
-        "value": 325
-      },
-      "last": {
-        "date": "2024-12-05 06:59:58",
-        "value": 328
-      },
-      "max": 365,
-      "median": 328,
-      "min": 320,
-      "offer": "General",
-      "trmi": "true"
-    },
-    {
       "_id": "2024-12-06",
       "avg": 327.76,
       "count_values": 456,
@@ -13658,6 +13639,25 @@
       "max": 1050.0,
       "median": 980.0,
       "min": 920.0,
+      "offer": "General",
+      "trmi": "true"
+    },
+    {
+      "_id": "2026-12-05",
+      "avg": 976.24,
+      "count_values": 636,
+      "cur": "USD",
+      "first": {
+        "date": "2026-12-04 07:00:04",
+        "value": 970.0
+      },
+      "last": {
+        "date": "2026-12-05 06:59:57",
+        "value": 980.0
+      },
+      "max": 1100.0,
+      "median": 980.0,
+      "min": 900.0,
       "offer": "General",
       "trmi": "true"
     }
