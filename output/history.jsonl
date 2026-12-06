@@ -100,3 +100,4 @@
 {"type": "prediction", "generated_at": "2026-12-06T19:40:03.462177+00:00", "date": "2026-12-11", "predicted": 983.96, "actual": null}
 {"type": "prediction", "generated_at": "2026-12-06T19:40:03.462177+00:00", "date": "2026-12-12", "predicted": 985.88, "actual": null}
 {"type": "prediction", "generated_at": "2026-12-06T19:40:03.462177+00:00", "date": "2026-12-13", "predicted": 985.31, "actual": null}
+{"type": "retrain", "at": "2026-12-06T21:02:41.571500+00:00", "best_model": "WeightedEnsemble", "score_val": 0.10266015728717844}
