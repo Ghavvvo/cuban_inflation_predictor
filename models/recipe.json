@@ -14,76 +14,76 @@
     {
       "index": 0,
       "model": "WeightedEnsemble",
-      "score_val": 0.10266015728717844,
-      "pred_time_val": 0.9017750109260305,
-      "fit_time_marginal": 0.2381383240000048,
+      "score_val": 0.45347197171338616,
+      "pred_time_val": 0.047690097849965696,
+      "fit_time_marginal": 0.23894564599999057,
       "fit_order": 8
     },
     {
       "index": 1,
-      "model": "Theta",
-      "score_val": 0.16646330668867132,
-      "pred_time_val": 0.5696935653686523,
-      "fit_time_marginal": 0.009988546371459961,
-      "fit_order": 5
+      "model": "DirectTabular",
+      "score_val": 0.45347197171338616,
+      "pred_time_val": 0.047406911849975586,
+      "fit_time_marginal": 1.1279957294464111,
+      "fit_order": 3
     },
     {
       "index": 2,
-      "model": "RecursiveTabular",
-      "score_val": 0.35969528451074784,
-      "pred_time_val": 0.043265342712402344,
-      "fit_time_marginal": 0.3784005641937256,
-      "fit_order": 2
+      "model": "Theta",
+      "score_val": 0.7212341039579833,
+      "pred_time_val": 0.5492708683013916,
+      "fit_time_marginal": 0.008694648742675781,
+      "fit_order": 5
     },
     {
       "index": 3,
-      "model": "Toto2",
-      "score_val": 0.42164800716524853,
-      "pred_time_val": 0.02080059051513672,
-      "fit_time_marginal": 1.2575864791870117,
-      "fit_order": 7
-    },
-    {
-      "index": 4,
       "model": "SeasonalNaive",
-      "score_val": 0.5771607702642185,
-      "pred_time_val": 1.4620203971862793,
-      "fit_time_marginal": 0.01076364517211914,
+      "score_val": 0.767030216341856,
+      "pred_time_val": 1.3884811401367188,
+      "fit_time_marginal": 0.010866165161132812,
       "fit_order": 1
     },
     {
-      "index": 5,
+      "index": 4,
       "model": "Chronos2",
-      "score_val": 0.8384440687276085,
-      "pred_time_val": 0.266019344329834,
-      "fit_time_marginal": 5.618701934814453,
+      "score_val": 0.7700513965559627,
+      "pred_time_val": 0.2558155059814453,
+      "fit_time_marginal": 4.442076921463013,
       "fit_order": 6
     },
     {
+      "index": 5,
+      "model": "Toto2",
+      "score_val": 1.0658157324079067,
+      "pred_time_val": 0.020684480667114258,
+      "fit_time_marginal": 0.8399736881256104,
+      "fit_order": 7
+    },
+    {
       "index": 6,
-      "model": "ETS",
-      "score_val": 1.1652200921420737,
-      "pred_time_val": 2.0020177364349365,
-      "fit_time_marginal": 0.010457038879394531,
-      "fit_order": 4
+      "model": "RecursiveTabular",
+      "score_val": 1.3689012805400582,
+      "pred_time_val": 0.04243731498718262,
+      "fit_time_marginal": 0.3805091381072998,
+      "fit_order": 2
     },
     {
       "index": 7,
-      "model": "DirectTabular",
-      "score_val": 3.2840493231848966,
-      "pred_time_val": 0.04915904998779297,
-      "fit_time_marginal": 4.004120588302612,
-      "fit_order": 3
+      "model": "ETS",
+      "score_val": 1.7013962785318506,
+      "pred_time_val": 1.9294869899749756,
+      "fit_time_marginal": 0.00885009765625,
+      "fit_order": 4
     }
   ],
   "baselines": {
     "naive": {
-      "MAE": 0.7142857142857143
+      "MAE": 7.857142857142857
     },
     "moving_avg_7": {
-      "MAE": 6.42857142857138
+      "MAE": 8.571428571428523
     }
   },
-  "data_last_date": "2026-12-06",
-  "last_retrain": "2026-12-06T21:02:41.571500+00:00"
+  "data_last_date": "2026-12-13",
+  "last_retrain": "2026-12-14T04:05:30.681519+00:00"
 }
