@@ -93,12 +93,19 @@
 {"type": "prediction", "generated_at": "2026-12-03T14:06:14.541698+00:00", "date": "2026-12-04", "predicted": 981.64, "actual": 980.0}
 {"type": "prediction", "generated_at": "2026-12-04T20:03:46.856169+00:00", "date": "2026-12-05", "predicted": 981.23, "actual": 980.0}
 {"type": "prediction", "generated_at": "2026-12-05T19:41:16.332859+00:00", "date": "2026-12-06", "predicted": 981.29, "actual": 980.0}
-{"type": "prediction", "generated_at": "2026-12-06T19:40:03.462177+00:00", "date": "2026-12-07", "predicted": 981.48, "actual": null}
-{"type": "prediction", "generated_at": "2026-12-06T19:40:03.462177+00:00", "date": "2026-12-08", "predicted": 981.51, "actual": null}
-{"type": "prediction", "generated_at": "2026-12-06T19:40:03.462177+00:00", "date": "2026-12-09", "predicted": 981.15, "actual": null}
-{"type": "prediction", "generated_at": "2026-12-06T19:40:03.462177+00:00", "date": "2026-12-10", "predicted": 983.5, "actual": null}
-{"type": "prediction", "generated_at": "2026-12-06T19:40:03.462177+00:00", "date": "2026-12-11", "predicted": 983.96, "actual": null}
-{"type": "prediction", "generated_at": "2026-12-06T19:40:03.462177+00:00", "date": "2026-12-12", "predicted": 985.88, "actual": null}
-{"type": "prediction", "generated_at": "2026-12-06T19:40:03.462177+00:00", "date": "2026-12-13", "predicted": 985.31, "actual": null}
+{"type": "prediction", "generated_at": "2026-12-06T19:40:03.462177+00:00", "date": "2026-12-07", "predicted": 981.48, "actual": 980.0}
+{"type": "prediction", "generated_at": "2026-12-06T19:40:03.462177+00:00", "date": "2026-12-08", "predicted": 981.51, "actual": 975.0}
+{"type": "prediction", "generated_at": "2026-12-06T19:40:03.462177+00:00", "date": "2026-12-09", "predicted": 981.15, "actual": 970.0}
+{"type": "prediction", "generated_at": "2026-12-06T19:40:03.462177+00:00", "date": "2026-12-10", "predicted": 983.5, "actual": 970.0}
+{"type": "prediction", "generated_at": "2026-12-06T19:40:03.462177+00:00", "date": "2026-12-11", "predicted": 983.96, "actual": 970.0}
+{"type": "prediction", "generated_at": "2026-12-06T19:40:03.462177+00:00", "date": "2026-12-12", "predicted": 985.88, "actual": 970.0}
+{"type": "prediction", "generated_at": "2026-12-06T19:40:03.462177+00:00", "date": "2026-12-13", "predicted": 985.31, "actual": 970.0}
 {"type": "retrain", "at": "2026-12-06T21:02:41.571500+00:00", "best_model": "WeightedEnsemble", "score_val": 0.10266015728717844}
 {"type": "retrain", "at": "2026-12-14T04:05:30.681519+00:00", "best_model": "WeightedEnsemble", "score_val": 0.45347197171338616}
+{"type": "prediction", "generated_at": "2026-12-15T09:06:54.854095+00:00", "date": "2026-12-15", "predicted": 984.51, "actual": null}
+{"type": "prediction", "generated_at": "2026-12-15T09:06:54.854095+00:00", "date": "2026-12-16", "predicted": 983.72, "actual": null}
+{"type": "prediction", "generated_at": "2026-12-15T09:06:54.854095+00:00", "date": "2026-12-17", "predicted": 983.59, "actual": null}
+{"type": "prediction", "generated_at": "2026-12-15T09:06:54.854095+00:00", "date": "2026-12-18", "predicted": 983.6, "actual": null}
+{"type": "prediction", "generated_at": "2026-12-15T09:06:54.854095+00:00", "date": "2026-12-19", "predicted": 982.24, "actual": null}
+{"type": "prediction", "generated_at": "2026-12-15T09:06:54.854095+00:00", "date": "2026-12-20", "predicted": 980.86, "actual": null}
+{"type": "prediction", "generated_at": "2026-12-15T09:06:54.854095+00:00", "date": "2026-12-21", "predicted": 980.01, "actual": null}
